@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pranav Kulkarni | Full Stack Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+/* PROFESSIONAL BACKGROUND */
+
+body{
+background: linear-gradient(135deg,#020617,#0f172a,#1e293b);
+color:#e2e8f0;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+width:100%;
+background:rgba(15,23,42,0.85);
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+z-index:1000;
+backdrop-filter:blur(12px);
+border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+nav h2{
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 10%;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.hero p{
+margin-top:20px;
+font-size:20px;
+color:#cbd5f5;
+}
+
+/* BUTTON */
+
+.btn{
+margin-top:30px;
+padding:12px 30px;
+background:#38bdf8;
+color:black;
+text-decoration:none;
+border-radius:30px;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn:hover{
+background:white;
+transform:scale(1.05);
+}
+
+/* SECTIONS */
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:36px;
+margin-bottom:60px;
+color:#38bdf8;
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+/* GLASSMORPHISM CARD */
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:25px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.1);
+transition:0.4s;
+box-shadow:0 8px 20px rgba(0,0,0,0.5);
+}
+
+/* HOVER EFFECT */
+
+.card:hover{
+transform:translateY(-12px) scale(1.02);
+box-shadow:0 15px 35px rgba(0,0,0,0.7);
+}
+
+/* IMAGE */
+
+.card img{
+margin-top:15px;
+border-radius:10px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+background:#020617;
+margin-top:40px;
+border-top:1px solid rgba(255,255,255,0.1);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Pranav</h2>
+<div>
+<a href="#about">About</a>
+<a href="#Eduaction">Eduaction</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#internship">Internship</a>
+<a href="#certificates">Certificates</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<h1>Hello, I'm <span>Pranav Balaji Kulkarni</span></h1>
+<p>Full Stack Developer | Python & PHP Developer | Data Analytics Enthusiast</p>
+<a href="#contact" class="btn">Contact Me</a>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<p style="text-align:center; max-width:900px; margin:auto;">
+I am a passionate Full Stack Developer with hands-on experience in building web applications and business management systems using PHP, Python, MySQL, and SQLite. 
+I have completed internships in software development and data analytics, gaining real-world experience in project development and business intelligence.
+</p>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<h2 class="section-title">Education</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>BSc Computer Science</h3>
+<p>Year: 2023 – 2026</p>
+<p>CGPA: 7.1</p>
+</div>
+
+<div class="card">
+<h3>HSC</h3>
+<p>M.J College Latur</p>
+<p>Year: 2023</p>
+</div>
+
+<div class="card">
+<h3>SSC</h3>
+<p>Shri Sanand High School Latur</p>
+<p>Year: 2021</p>
+</div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2 class="section-title">Technical Skills</h2>
+<div class="grid">
+<div class="card"><h3>Frontend</h3><p>HTML, CSS, Bootstrap, JavaScript, Angular</p></div>
+<div class="card"><h3>Backend</h3><p>PHP, Python</p></div>
+<div class="card"><h3>Database</h3><p>MySQL, SQLite</p></div>
+<div class="card"><h3>Tools</h3><p>XAMPP, VS Code, Power BI, Excel</p></div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2 class="section-title">Projects</h2>
+<div class="grid">
+
+<div class="card">
+<h3>SmartCart – E-Commerce</h3>
+<p>Full-stack web application with authentication, cart system, admin dashboard, and order management.</p>
+<img src="C:\Users\prana\OneDrive\Documents\Desktop\Share Market\Pictures\Screenshots\Screenshot 2026-03-03 182221.png" width="100%">
+</div>
+
+<div class="card">
+<h3>Restaurant Management System</h3>
+<p>Python-based sales and revenue tracking system with Excel export and SQLite database.</p>
+<img src="C:\Users\prana\OneDrive\Documents\Desktop\Share Market\Pictures\Screenshots\Screenshot 2026-03-03 180334.png" width="100%">
+</div>
+
+<div class="card">
+<h3>Medical Management System</h3>
+<p>GUI-based Python application for medicine stock, billing, receipt generation and sales history.</p>
+<img src="C:\Users\prana\OneDrive\Documents\Desktop\Share Market\Pictures\Screenshots\Screenshot 2026-03-03 174746.png" width="100%">
+</div>
+
+</div>
+</section>
+
+<!-- INTERNSHIP -->
+<section id="internship">
+<h2 class="section-title">Internship Experience</h2>
+<div class="grid">
+<div class="card">
+<h3>SoftTech Solutions</h3>
+<p>6 Months Internship (July 2025 – Nov 2025)</p>
+<img src="C:\Users\prana\Downloads\1764334711158.jpg" width="100%">
+</div>
+<div class="card">
+<h3>Business & Data Analytics – YBI Foundation</h3>
+<p>Worked on Excel, SQL, Power BI, KPI dashboards & data visualization.</p>
+<img src="C:\Users\prana\OneDrive\Documents\Desktop\Share Market\Pictures\Screenshots\Screenshot 2026-03-03 174054.png" width="100%">
+</div>
+</div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+<h2 class="section-title">Certificates</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Angular Certification</h3>
+<!-- इथे image path टाक -->
+<img src="C:\Users\prana\Downloads\1751176623297.jpg" width="100%">
+</div>
+
+<div class="card">
+<h3>Internship Certificate</h3>
+<img src="C:\Users\prana\Downloads\1764334711158.jpg" width="100%">
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2 class="section-title">Contact Me</h2>
+<p style="text-align:center;">
+Email: kulkarnipranav315@gmail.com <br><br>
+LinkedIn: linkedin.com/in/pranav-kulkarni-515a64302 <br><br>
+GitHub: github.com/kulkarnipranav315
+</p>
+</section>
+
+<footer>
+© 2026 Pranav Kulkarni | Professional Developer Portfolio
+</footer>
+
+</body>
+</html>
